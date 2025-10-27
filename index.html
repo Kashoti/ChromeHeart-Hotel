@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CHROME HEART HOTEL</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chrome Heart Hotel offers luxurious accommodation, exclusive dining, and top-notch conference facilities in Malawi." />
+    <link rel="stylesheet" href="./style.css"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+   
+  </head>
+
+  <body>
+    <section  id="header-booking">
+      <header class="first-part">
+        <div class="menu-toggle" onclick="toggleMenu()" role="button" aria-label="Toggle navigation menu" tabindex="0">☰</div>
+
+        <nav class="home-buttons" id="nav-menu">
+          <a href="#" target="_self"  class="refresh"><span>home</span></a>
+          <a href="#" target="_self">about us</a>
+          <a href="#" target="_self">rooms</a>
+          <a href="#" target="_self">services</a>
+          <a href="#" target="_self">gallery</a>
+          <a href="#" target="_self">blog</a>
+          <a href="#" target="_self">contact</a>
+        </nav>
+        <a href="#booking" target="_self" class="booking-button">book now</a>
+      
+      </header>
+      <div class="logo">
+        <div class="chrome-wrapper">
+          <div class="chrome">
+            <h1>CHROME HEART<span class="art"><br/> HOTEL</span></h1>
+            <p id="theme">Lose yourself, Find yoursel</p>
+          </div>
+          <div id="circle"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <main>
+      <section class="second-part">
+        <div class="hotel-package">
+          <h2 class="package-head"><span>HOTEL PACKAGES</span></h2>
+          <div class="para-1">
+            <p>Et dignissimos assumenda fuga non harum explicabo et perspiciatis voluptatem non quasi omnis ut quod perferendis!
+              vitae. Et eius laboriosam sit  ullam facilis et sapiente dolor.
+            </p>
+            <p>Lorem ipsum dolor sit amet. 33 tempora blanditiis in asperiores laborum ea velit aliquam? Ea distinctio ipsa vel nihil atque ea officiis deserunt a soluta error.</p>
+          </div>
+
+          <div class="package-pictures">
+            <div class="luxurious">
+              <img   src="./image/image-2.jpg" alt="luxurious room with white lighting"  loading="lazy"/>
+              <div class="sub"><h3>Luxurious Accomodation</h3></div>
+              
+              <a class="explore" href="#" target="_self">EXPLORE</a>
+            </div>
+
+            <div class="dinner">
+              <img src="./image/dinner.jpg" alt="dining setup with ambient lighting"  loading="lazy"/>
+              <div class="sub" ><h3>Exclusive Dinner Areas</h3></div>
+              <a class="explore" href="#" target="_self">EXPLORE</a>
+            </div>
+
+            <div class="conference">
+              <img src="./image/conference.jpg"  alt="Conference room with seating and projector"  loading="lazy"/>
+              <div class="sub"><h3>Conference & Event Facilities</h3></div>
+              <a class="explore" href="#" target="_self">EXPLORE</a>
+            </div>
+          </div>
+        </div>
+      
+      </section>
+
+      <section class="third-part">
+        <div class="purple">
+          <div class="upper-layer">
+            <div>
+              <img src="./image/food.jpg" alt="food setup"  loading="lazy"/>
+
+            </div>
+            <div>
+              <img src="./image/bear.jpg" alt="bear at poor edge" loading="lazy"/>
+
+            </div>
+            <div class="why-us">
+              <h2>Why Choose Us?</h2>
+              <p>Et dignissimos assumenda fuga non harum explicabo et perspiciatis voluptatem non quasi omnis ut quod perferendis!
+              vitae. Et eius laboriosam sit  ullam facilis et sapiente dolor.
+              </p>
+              <p class="p2">Lorem ipsum dolor sit amet. 33 tempora blanditiis in asperiores laborum ea velit aliquam? Ea distinctio ipsa vel nihil atque ea officiis deserunt a soluta error.</p>
+              <a href="#" target="#">Discover More</a>
+            </div>
+
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="booking-form-section">
+        <div class="form-wrapper">
+          <form method="post"  action="#">
+            <fieldset>
+              <legend>Book For Your Stay</legend>
+              <p>Fill in your details to book a room at Chrome Heart Hotel.</p>
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name"required />
+
+              <label for="email">Email</label>
+              <input type="email"id="email" name="email" placeholder="Email address" required/>
+                  
+              <label for="phone-number">Phone Number</label>
+              <input type="tel" id="phone-number" name="phone-number" required/>
+
+              <label for="rooms-selection">Room Type </label>
+              <select id="rooms-selection"name="room-type" required>
+                <option value="" >(select)</option>
+                <option value="1">Single Room </option>
+                <option value="2">Double Room</option>
+                <option value="3">Twin Room</option>
+                <option value="4">Triple Room</option>
+                <option value="5">Queen Room</option>
+                <option value="6">King Room</option>
+                <option value="7">Suite</option>
+                <option value="8">Family Room</option>
+                <option value="9">Executive Room/Business Room</option>
+                <option value="10">Deluxe Room/Superior Room</option>
+                <option value="11">Presidential Suite/Penthouse</option>
+              </select>
+                
+              <label for="check-in">Check-in</label>
+              <input type="date" id="check-in" name="check-in" required/>
+
+              <label for="check-out">Check-out</label>
+              <input type="date" id="check-out" name="check-out" required/>
+
+              <label>Guest </label>
+              <input type="number"id="guest" name="guest" min="1" max="120" required/>
+
+              <input type="submit" value="Book Now"/>
+
+            </fieldset>
+          </form>
+        </div>
+
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="all-link">
+          <div class="top">
+            <h3>
+             <a href="#" target="#" class="footer-logo">CHROME HEART<br/><span>HOTEL</span></a> 
+            </h3>
+          </div>
+          <div class="links">
+            <h3>LINKS</h3>
+            <a href="#" target="#">About Us</a>
+            <a href="#" target="#">Rooms</a>
+            <a href="#" target="#">Services</a>
+            <a href="#" target="#">Gallery</a>
+            <a href="#" target="#">Blog</a>
+            <a href="#" target="#">Terms & Conditions</a>
+            <a href="#" target="#">Privacy & Policy</a>
+          </div>
+          <div class="connect">
+            <h3>CONNECT WITH US</h3>
+            <P>We are social!Follow, Like and Subscribe to our Social Media page to see more.</P>
+            <a href="#" target="#" aria-label="facebook"><img src="./icons/icons8-facebook-50.png" alt="facebook icon"/></a>
+            <a href="#" target="#" aria-label="youtube"><img src="./icons/icons8-youtube-50.png" alt="youtube icon"/></a>
+            <a href="#" target="#" aria-label="instagram"><img src="./icons/icons8-instagram-logo-48.png" alt="instagram icon"/></a>
+            <a href="#" target="#" aria-label="x"><img src="./icons/icons8-x-50 (1).png" alt="X icon"/></a>
+          </div>
+          <div class="in-touch">
+            <h3>GET IN TOUCH</h3>
+            <p>24 grally road Chilomoni,Blantyre.<br>Republic of Malawi,Africa.</p>
+            <hr/>
+            <p><img src="./icons/icons8-phone-48.png" alt="Phone icon" class="icon-small" />+265 995 698 807</p>
+            <p><img src="./icons/icons8-email-50.png" alt="email icon" class="icon-small"/>reservation@chromehearthotel.com</p>
+          </div>
+
+        </div>
+      </div>
+      <div class=" b-tech">
+      <p>© 2025 Hokanex Systems, (Hopeson Kashoti). All rights reserved.</p>
+    </div>
+
+      
+    </footer>
+    
+    
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("nav-menu");
+        menu.classList.toggle("show");
+      }
+    </script>
+  </body>
+</html>
